@@ -113,7 +113,9 @@ I am grateful to [Kristian Gjøsteen](https://www.ntnu.edu/employees/kristian.gj
 
 ## Visitors
 
+- [Thom Wiggers](https://thomwiggers.nl), Senior Cryptography Researcher at PQShield (November 2026)
 - [René Mayrhofer](https://www.mayrhofer.eu.org), Professor at Johannes Kepler University (November 2026)
+- [Diego F. Aranha](https://dfaranha.github.io), Associate Professor at Aarhus University (August 2022 and October 2026)
 - [Shai Levin](https://science.capetown), Postdoc at Chalmers University of Technology (September 2026)
 - [Chris Brzuska](https://www.aalto.fi/en/people/chris-brzuska), Associate Professor at Aalto University (February 2026)
 - [Tyge Tiessen](https://orbit.dtu.dk/en/persons/tyge-tiessen), Associate Professor at the Technical University of Denmark (February 2026)
@@ -128,20 +130,19 @@ I am grateful to [Kristian Gjøsteen](https://www.ntnu.edu/employees/kristian.gj
 - [Anca Nitulescu](https://www.di.ens.fr/~nitulesc), Researcher at Protocol Labs (May 2023, with Anamaria Costache)
 - [Katharina Boudgoust](https://katinkabou.github.io), Postdoc at Aarhus University (January 2023, with Anamaria Costache)
 - [Patrick Hough](https://www.patrick-hough.com), PhD student at the University of Oxford (November 2022)
-- [Diego F. Aranha](https://dfaranha.github.io), Associate Professor at Aarhus University (August 2022 and October 2026)
 - [Akira Takahashi](https://akiratk0355.github.io), Postdoc at Aarhus University (May 2022)
 
 ## Research Visits
 
+- [Daniel Slamanig](https://danielslamanig.info) at the University of the Bundeswehr Munich (June 2025, April 2026, and March 2027)
 - [Anna Lysyanskaya](https://cs.brown.edu/people/alysyans) at Brown University (June 2026)
 - [Akira Takahashi](https://akiratk0355.github.io) at J.P. Morgan AI Research & AlgoCRYPT Center of Excellence (June 2026)
 - [Eysa Lee](https://www.eysalee.com) at Barnard College (June 2026)
-- [Daniel Slamanig](https://danielslamanig.info) at the University of the Bundeswehr Munich (June 2025 and April 2026)
 - [Jiaxin Pan](https://sites.google.com/view/jiaxinpan) at the University of Kassel (June 2025)
+- [Maribel G. Vasco](https://sites.google.com/site/maribelurjc), [Dario Fiore](https://www.dariofiore.it), and [Ignacio Cascudo](https://software.imdea.org/~ignacio.cascudo) at IMDEA Software Institute (September 2023 and May 2025)
 - [Xavier Boyen](https://www.qut.edu.au/about/our-people/academic-profiles/xavier.boyen) at Queensland University of Technology (April 2024, and March and April 2025)
 - [Ngoc Khanh Nguyen](https://khanhcrypto.github.io) at King's College London (February 2025)
 - [Christian Majenz](https://www.christianmajenz.info/about-me.html) at DTU Compute (November 2023)
-- [Maribel G. Vasco](https://sites.google.com/site/maribelurjc), [Dario Fiore](https://www.dariofiore.it), and [Ignacio Cascudo](https://software.imdea.org/~ignacio.cascudo) at IMDEA Software Institute (September 2023 and May 2025)
 - [Diego F. Aranha](https://dfaranha.github.io) at Aarhus University (June 2023)
 - [Thomas Haines](https://comp.anu.edu.au/people/thomas-haines) at the Australian National University (December 2022)
 - [Jonathan Katz](https://www.cs.umd.edu/~jkatz) at the University of Maryland (October 2021 to February 2022)
