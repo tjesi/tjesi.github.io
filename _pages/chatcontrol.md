@@ -8,7 +8,7 @@ Since 2022, the European Union has been negotiating a [regulation to prevent and
 
 This page gives a short introduction for readers who are new to the topic, explains the main technical objections, and collects the open letters, official assessments, research papers, talks, and websites that I find most useful. The views on this page are my own and do not represent those of NTNU.
 
-*Last updated: October 2026.*
+*Last updated: December 2026.*
 
 ## What is Chat Control?
 
@@ -39,7 +39,7 @@ A temporary regulation, [Regulation (EU) 2021/1232](https://eur-lex.europa.eu/el
 | December 2025 | Trilogue negotiations between the Parliament, the Council, and the Commission start. |
 | April 2026 | After the European Parliament rejects an extension in March (311 votes against, 228 in favour), the interim regulation expires on April 3. |
 | July 2026 | The interim regulation is reinstated as [Regulation (EU) 2026/1881](https://eur-lex.europa.eu/eli/reg/2026/1881/oj/eng) until April 2028, now explicitly excluding end-to-end encrypted communication. |
-| October 2026 | As of this writing, trilogue negotiations on the permanent regulation continue under the Irish presidency. Whether to allow voluntary scanning or only targeted detection is the main open issue. |
+| December 2026 | Trilogue negotiations on the permanent regulation continue under the Irish presidency, and a new presidency proposal is discussed in early December. Whether to allow voluntary scanning or only targeted detection is the main open issue. In a [new open letter](https://csa-scientist-open-letter.org/Dec2026), scientists urge negotiators to reject indiscriminate scanning and to support the Parliament's position of detection only against suspects identified by a judicial authority. |
 
 See the Council's [timeline](https://www.consilium.europa.eu/en/policies/prevent-child-sexual-abuse/timeline-prevention-of-child-sexual-abuse/) and [Patrick Breyer's page](https://www.patrick-breyer.de/en/posts/chat-control/) for the latest news.
 
@@ -104,6 +104,7 @@ Scientists and researchers from around the world have published a series of join
 | September 2025 | [Joint statement of scientists and researchers on the EU Presidency's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Sep2025) | 807 from 37 countries | Co-author and press contact for Norway |
 | November 2025 | [Comments on the EU Presidency's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Nov2025) | 17 senior researchers from 14 countries | Co-author |
 | March 2026 | [Joint Statement of Security and Privacy Scientists and Researchers on Age Assurance](https://csa-scientist-open-letter.org/ageverif-Feb2026) | 438 from 32 countries | Co-author and press contact for Norway |
+| December 2026 | [Concerns Regarding the Proposed Detection Obligations under the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Dec2026) | 473 from 34 countries | Signatory and press contact for Norway |
 
 ## Official assessments
 
@@ -149,7 +150,7 @@ Norway is not a member of the EU, but the regulation is considered relevant for 
 
 I have followed the debate since Apple announced its plans for client-side scanning in 2021, and have commented on the proposal in Norwegian media since it was published in 2022. When the first joint statement from scientists was published in July 2023, I [told NRK](https://nrkbeta.no/2023/07/05/massivt-opprop-mot-a-skanne-mobiler-for-overgrepsmateriale/) that it is important that experts in digital security and privacy clearly explain the practical consequences of the proposal and the weaknesses of the technologies it relies on. I compared the proposal to installing surveillance cameras in every room of every home to make sure that no one is planning a crime.
 
-I signed the joint statements in May and October 2024, and I have been the press contact for Norway since October 2024. Since September 2025, I have been a co-author of all the letters: the joint statement on the Danish presidency's proposal in September 2025, which was signed by 807 scientists from 37 countries; the short technical comment by 17 senior researchers from 14 countries in November 2025, explaining why "voluntary" scanning and risk mitigation still threaten end-to-end encryption; and the joint statement on age assurance in March 2026.
+I signed the joint statements in May and October 2024, and I have been the press contact for Norway since October 2024. From September 2025 to March 2026, I co-authored all the letters: the joint statement on the Danish presidency's proposal in September 2025, which was signed by 807 scientists from 37 countries; the short technical comment by 17 senior researchers from 14 countries in November 2025, explaining why "voluntary" scanning and risk mitigation still threaten end-to-end encryption; and the joint statement on age assurance in March 2026. In December 2026, I signed and was the press contact for Norway for the letter on the detection obligations in the presidency's latest trilogue proposal, which warns that hash-based detection is easy to evade and to abuse for false accusations, and that no known method detects new material or grooming with acceptable error rates.
 
 My main message has been the same throughout:
 
