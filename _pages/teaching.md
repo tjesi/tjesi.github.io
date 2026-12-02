@@ -21,6 +21,10 @@ The material for my courses is publicly available on the course websites for [TT
 
 - Applied Cryptography and Network Security ([TTM4135](https://www.ntnu.edu/studies/courses/TTM4135)) at NTNU (lecturer)
 
+**Fall 2027**
+
+- Post-Quantum Cryptography (PhD course [IIK8105](https://www.ntnu.edu/studies/courses/IIK8105)) at NTNU (lecturer)
+
 ## Previous Semesters
 
 **Spring 2026**
