@@ -7,9 +7,10 @@ Conferences, workshops, and seminars I have attended or will attend.
 
 ## 2027
 
-- **[Eurocrypt 2027](https://eurocrypt.iacr.org/2027)**: The 46th Annual International Conference on the Theory and Applications of Cryptographic Techniques. April 11–15, 2027 – Eindhoven, Netherlands.
-- **[PrivCrypt 2027](https://privcryptworkshop.github.io)**: International Workshop on Foundations and Applications of Privacy-Enhancing Cryptography. April 2027 – Eindhoven, Netherlands.
 - **[NKS 2027](https://wiki.math.ntnu.no/nks/nks27)**: Norsk Kryptoseminar. 2027 – Trondheim, Norway.
+- **[Eurocrypt 2027](https://eurocrypt.iacr.org/2027)**: The 46th Annual International Conference on the Theory and Applications of Cryptographic Techniques. April 11–15, 2027 – Eindhoven, Netherlands.
+- **[PrivCrypt 2027](https://privcryptworkshop.github.io)**: International Workshop on Foundations and Applications of Privacy-Enhancing Cryptography. April 11, 2027 – Eindhoven, Netherlands.
+- **[NDC Sec 2027](https://ndcsecurity.com)**: Norwegian Developer Conference Security. February 17–18, 2027 – Oslo, Norway.
 
 ## 2026
 
