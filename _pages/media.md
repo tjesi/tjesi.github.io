@@ -5,6 +5,7 @@ permalink: /media/
 
 ## Interviews
 
+- [Slår alarm etter hemmelige AI-funn: – Det har ingenting å si hvor sikker din egen mobil er, sier NTNU-forsker](https://www.finansavisen.no/teknologi/2026/12/03/8400635/slar-alarm-etter-hemmelige-ai-funn-det-har-ingenting-a-si-hvor-sikker-din-egen-mobil-er-sier-ntnu-forsker), Finansavisen, December 3, 2026.
 - [Dette betyr PHP avdekkningen for studenter](https://www.underdusken.no/data-sit/dette-betyr-php-avdekkningen-for-studenter/349904), Under Dusken, October 24, 2026.
 - [EU vil overvåke chat-meldingene dine](https://www.nrk.no/urix/chat-control_-eu-vil-masseovervake-innbyggerne-1.17983785), NRK, August 14, 2026.
 - [Politiet vil kunne skanne alle meldingene dine med kunstig intelligens](https://subjekt.no/2025/09/30/politiet-vil-kunne-skanne-alle-meldingene-dine-med-kunstig-intelligens/), Subjekt, September 30, 2025.
@@ -47,7 +48,7 @@ permalink: /media/
 
 ## Commentaries and Blog Posts
 
-- [Informatikkens nobelpris til pionerene bak kvantekommunikasjon](https://www.digi.no/artikler/debatt-informatikkens-nobelpris-til-pionerene-bak-kvantekommunikasjon/570311), digi.no, April 5, 2026.
+- [Fikk informatikkens nobelpris: Å beskrive dem som bautaer er faktisk en underdrivelse](https://www.digi.no/artikler/debatt-informatikkens-nobelpris-til-pionerene-bak-kvantekommunikasjon/570311), digi.no, April 5, 2026.
 - [Spekulativ kvanteteknologi løser ikke sikkerhetsproblemene våre](https://www.digi.no/artikler/debatt-spekulativ-kvanteteknologi-loser-ikke-sikkerhetsproblemene-vare/568500), digi.no, February 20, 2026.
 - [Bitcoindebatt: Tar fundamentalt feil i sitt forsvar av krypto](https://www.morgenbladet.no/ideer/debatt/2024/09/27/bitcoindebatt-tar-fundamentalt-feil-i-sitt-forsvar-av-krypto), Morgenbladet, September 27, 2024.
 - [EU-kommisjonens forsvar for Chat Control 2.0 bygger på enten løgn eller inkompetanse](https://www.morgenbladet.no/ideer/kronikk/2023/09/05/eu-kommisjonens-forsvar-for-chat-control-20-bygger-pa-enten-logn-eller-inkompetanse), Morgenbladet, September 5, 2023.
