@@ -23,6 +23,7 @@ The material for my courses is publicly available on the course websites for [TT
 
 **Fall 2027**
 
+- Secure Cryptographic Implementations ([TTM4205](https://www.ntnu.edu/studies/courses/TTM4205)) at NTNU (lecturer)
 - Post-Quantum Cryptography (PhD course [IIK8105](https://www.ntnu.edu/studies/courses/IIK8105)) at NTNU (lecturer)
 
 ## Previous Semesters
