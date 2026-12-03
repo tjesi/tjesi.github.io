@@ -5,7 +5,8 @@ permalink: /media/
 
 ## Interviews
 
-- [Slår alarm etter hemmelige AI-funn: – Det har ingenting å si hvor sikker din egen mobil er, sier NTNU-forsker](https://www.finansavisen.no/teknologi/2026/12/03/8400635/slar-alarm-etter-hemmelige-ai-funn-det-har-ingenting-a-si-hvor-sikker-din-egen-mobil-er-sier-ntnu-forsker), Finansavisen, December 3, 2026.
+- [Fekk tilgang til nesten 500 Telenor-kontoar ved ein feil](https://www.nrk.no/trondelag/mann-fekk-tilgang-til-nesten-500-telenor-kontoar-ved-ein-feil_-domt-til-fengsel-i-trondelag-tingrett-1.18091262), NRK, December 3, 2026.
+- [Hemmelig AI-funn: – Dette er ikke lenger en øvelse](https://www.finansavisen.no/teknologi/2026/12/03/8400635/slar-alarm-etter-hemmelige-ai-funn-det-har-ingenting-a-si-hvor-sikker-din-egen-mobil-er-sier-ntnu-forsker), Finansavisen, December 3, 2026.
 - [Dette betyr PHP avdekkningen for studenter](https://www.underdusken.no/data-sit/dette-betyr-php-avdekkningen-for-studenter/349904), Under Dusken, October 24, 2026.
 - [EU vil overvåke chat-meldingene dine](https://www.nrk.no/urix/chat-control_-eu-vil-masseovervake-innbyggerne-1.17983785), NRK, August 14, 2026.
 - [Politiet vil kunne skanne alle meldingene dine med kunstig intelligens](https://subjekt.no/2025/09/30/politiet-vil-kunne-skanne-alle-meldingene-dine-med-kunstig-intelligens/), Subjekt, September 30, 2025.
