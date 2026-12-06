@@ -19,6 +19,7 @@ A short [biography and press photo](/bio/) are available for talks, events, and 
 
 ## News
 
+- In an [interview with Morgenbladet](https://www.morgenbladet.no/samfunn/kryptokalypsen-er-avlyst-inntil-videre/10663517) (in Norwegian), I explain why the recent reports about AI finding weaknesses in today's cryptography are more reassuring than alarming, and why the transition to quantum-safe cryptography should continue at full speed.
 - I rewrote the [Lattices](/lattices/) page with an introduction to lattice-based cryptography, a brief history of the field, and a curated selection of resources, and added new pages about [Chat Control](/chatcontrol/), [digital identity wallets](/wallets/), and the [NTNU Applied Cryptology Lab](/nacl/).
 - The [Cryptology and Social Life](https://www.ntnu.edu/iik/cryptology-and-social-life) project has been awarded four four-year PhD positions through NTNU's internal call "A more resilient society". The new project will develop secure, privacy-preserving, and democratically aligned digital identity wallets for Norway, with one PhD position in each of the four participating departments from 2027 to 2031.
 - Our paper [Olingo: Threshold Lattice Signatures with DKG and Identifiable Abort](https://eprint.iacr.org/2025/1789) was accepted to [ACM CCS 2026](https://www.sigsac.org/ccs/CCS2026). This is joint work with Kamil Doruk Gur, Patrick Hough, Jonathan Katz, and Caroline Sandsbråten.
