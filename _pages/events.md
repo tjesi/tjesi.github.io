@@ -20,7 +20,7 @@ Conferences, workshops, and seminars I have attended or will attend.
 - **[Eurocrypt 2026](https://eurocrypt.iacr.org/2026)**: The 45th Annual International Conference on the Theory and Applications of Cryptographic Techniques. May 10–14, 2026 – Rome, Italy.
 - **[PrivCrypt 2026](https://privcryptworkshop.github.io)**: International Workshop on Foundations and Applications of Privacy-Enhancing Cryptography. May 10, 2026 – Rome, Italy.
 - **[Privacy-Preserving Authentication](https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/26171)**: Dagstuhl Seminar on Privacy-Preserving Authentication. April 19–24, 2026 – Dagstuhl, Germany.
-- **[NDC Sec 2026](https://ndc-security.com)**: Norwegian Developer Conference Security. March 2–5, 2026 – Oslo, Norway.
+- **[NDC Sec 2026](https://ndcsecurity.com)**: Norwegian Developer Conference Security. March 2–5, 2026 – Oslo, Norway.
 
 ## 2025
 
@@ -33,7 +33,7 @@ Conferences, workshops, and seminars I have attended or will attend.
 - **[ArcticCrypt 2025](https://simula-uib.com/arcticcrypt2025)**: The World’s Northernmost Cryptography Conference. July 6–11, 2025 – Longyearbyen, Svalbard.
 - **[PrivCrypt 2025](https://privcryptworkshop.github.io)**: International Workshop on Foundations and Applications of Privacy-Enhancing Cryptography. June 24, 2025 – Munich, Germany.
 - **[PKC 2025](https://pkc.iacr.org/2025)**: The International Conference on Practice and Theory in Public Key Cryptography. May 12–15, 2025 – Røros, Norway.
-- **[NDC Sec 2025](https://ndc-security.com)**: Norwegian Developer Conference Security. January 20–23, 2025 – Oslo, Norway.
+- **[NDC Sec 2025](https://ndcsecurity.com)**: Norwegian Developer Conference Security. January 20–23, 2025 – Oslo, Norway.
 
 ## 2024
 
@@ -98,7 +98,7 @@ Conferences, workshops, and seminars I have attended or will attend.
 - **[RSA Conference 2018](https://www.rsaconference.com/events/us18)**: April 16–20, 2018 – San Francisco, USA.
 - **[San Francisco CyberTalks](https://www.cyberscoop.com/events/sf-cybertalks)**: April 16, 2018 – San Francisco, USA.
 - **[NIST Workshop](https://csrc.nist.gov/Events/2018/First-PQC-Standardization-Conference)**: The First PQC Standardization Conference. April 11–13, 2018 – Fort Lauderdale, USA.
-- **[PQCrypto 2018](http://www.math.fau.edu/pqcrypto2018)**: The Ninth International Conference on Post-Quantum Cryptography. April 9–11, 2018 – Fort Lauderdale, USA.
+- **PQCrypto 2018**: The Ninth International Conference on Post-Quantum Cryptography. April 9–11, 2018 – Fort Lauderdale, USA.
 
 ## 2017
 

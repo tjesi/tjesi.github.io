@@ -53,17 +53,17 @@ The material for my courses is publicly available on the course websites for [TT
 
 **Fall 2022**
 
-- Discrete Mathematics ([TMA4140](https://www.ntnu.edu/studies/courses/TMA4140)) at NTNU (lecturer)
+- Discrete Mathematics ([TMA4140](https://www.ntnu.edu/studies/courses/TMA4140/2022)) at NTNU (lecturer)
 
 **Spring 2021**
 
-- Mathematical Modelling and ICT in the Teaching of Mathematics ([SKOLE6232](https://www.ntnu.edu/studies/courses/SKOLE6232)) at NTNU (guest lecture)
+- Mathematical Modelling and ICT in the Teaching of Mathematics ([SKOLE6232](https://www.ntnu.edu/studies/courses/SKOLE6232/2020)) at NTNU (guest lecture)
 
 **Spring 2020**
 
-- Calculus 3 – Linear Algebra ([TMA4115](https://www.ntnu.edu/studies/courses/TMA4115)) at NTNU (lecturer)
+- Calculus 3 – Linear Algebra ([TMA4115](https://www.ntnu.edu/studies/courses/TMA4115/2019)) at NTNU (lecturer)
 - Creative Work with ICT – Teacher Education (EVL-LSPU401) at HVL (lecturer)
-- Mathematical Modelling and ICT in the Teaching of Mathematics ([SKOLE6232](https://www.ntnu.edu/studies/courses/SKOLE6232)) at NTNU (guest lecture)
+- Mathematical Modelling and ICT in the Teaching of Mathematics ([SKOLE6232](https://www.ntnu.edu/studies/courses/SKOLE6232/2019)) at NTNU (guest lecture)
 - Applied Programming for Teachers ([IT6204](https://www.ntnu.edu/studies/courses/IT6204)) at NTNU (guest lecture)
 
 **Fall 2019**
@@ -73,7 +73,7 @@ The material for my courses is publicly available on the course websites for [TT
 
 **Spring 2019**
 
-- Calculus 3 – Linear Algebra ([TMA4115](https://www.ntnu.edu/studies/courses/TMA4115)) at NTNU (head teaching assistant and seven lectures)
+- Calculus 3 – Linear Algebra ([TMA4115](https://www.ntnu.edu/studies/courses/TMA4115/2018)) at NTNU (head teaching assistant and seven lectures)
 - Programming for Teachers 2 (EVL-PROG201) at HVL (lecturer)
 - Applied Programming for Teachers ([IT6204](https://www.ntnu.edu/studies/courses/IT6204)) at NTNU (guest lecture)
 - Applied Cryptography and Network Security ([TTM4135](https://www.ntnu.edu/studies/courses/TTM4135)) at NTNU (guest lecture)

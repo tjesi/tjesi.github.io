@@ -32,7 +32,7 @@ permalink: /media/
 - [EU vil ta nettovergripere ved å overvåke oss alle](https://www.aftenposten.no/kultur/i/q1QK10/eu-vil-ta-nettovergripere-ved-aa-overvaake-oss-alle), Aftenposten, March 27, 2023.
 - [Nå kan du skjule alle dine meldinger, bilder og video mye lettere](https://www.aftenposten.no/kultur/i/xg56nR/naa-kan-du-skjule-alle-dine-meldinger-bilder-og-video-mye-lettere-rettsvesenet-er-bekymret), Aftenposten, March 14, 2023.
 - [Gjekk rett inn i professor-jobb](https://grannar.no/2022/10/gjekk-rett-inn-i-professor-jobb), Grannar, October 18, 2022.
-- [Er kvantemaskiner en sikkerhetstrussel? Vi spør Tjerand Silde i jakten på svar](https://www.aplia.no/blogg/er-kvantemaskiner-en-sikkerhetstrussel-vi-spor-tjerand-silde-i-jakten-pa-svar), Aplia, September 29, 2022.
+- Er kvantemaskiner en sikkerhetstrussel? Vi spør Tjerand Silde i jakten på svar, Aplia, September 29, 2022.
 - [Algoritmen skulle beskytte oss på internett. Den ble knekt på én time](https://www.aftenposten.no/kultur/i/rlLx7w/algoritmen-skulle-beskytte-oss-paa-internett-den-ble-knekt-paa-en-time), Aftenposten, September 24, 2022.
 - [Kan de rike redde krypto? Med en helt ny metode skal miljøproblemet løses](https://www.aftenposten.no/kultur/i/XbwGJg/kan-de-rike-redde-krypto-med-en-helt-ny-metode-skal-miljoeproblemet-loeses), Aftenposten, September 15, 2022.
 - [Maskiner som denne kan drepe internett](https://www.aftenposten.no/kultur/i/v5a7lp/maskiner-som-denne-kan-drepe-internett), Aftenposten, July 18, 2022.
@@ -51,8 +51,8 @@ permalink: /media/
 ## Commentaries and Blog Posts
 
 - [Fikk informatikkens nobelpris: Å beskrive dem som bautaer er faktisk en underdrivelse](https://www.digi.no/artikler/debatt-informatikkens-nobelpris-til-pionerene-bak-kvantekommunikasjon/570311), digi.no, April 5, 2026.
-- [Spekulativ kvanteteknologi løser ikke sikkerhetsproblemene våre](https://www.digi.no/artikler/debatt-spekulativ-kvanteteknologi-loser-ikke-sikkerhetsproblemene-vare/568500), digi.no, February 20, 2026.
-- [Bitcoindebatt: Tar fundamentalt feil i sitt forsvar av krypto](https://www.morgenbladet.no/ideer/debatt/2024/09/27/bitcoindebatt-tar-fundamentalt-feil-i-sitt-forsvar-av-krypto), Morgenbladet, September 27, 2024.
+- [Spekulativ kvanteteknologi løser ikke sikkerhetsproblemene våre](https://www.digi.no/debatt/spekulativ-kvanteteknologi-loser-ikke-sikkerhetsproblemene-vare/3323294), digi.no, February 20, 2026.
+- [Bitcoindebatt: Tar fundamentalt feil i sitt forsvar av krypto](https://www.morgenbladet.no/ideer/bitcoindebatt-tar-fundamentalt-feil-i-sitt-forsvar-av-krypto/9492390), Morgenbladet, September 27, 2024.
 - [EU-kommisjonens forsvar for Chat Control 2.0 bygger på enten løgn eller inkompetanse](https://www.morgenbladet.no/ideer/kronikk/2023/09/05/eu-kommisjonens-forsvar-for-chat-control-20-bygger-pa-enten-logn-eller-inkompetanse), Morgenbladet, September 5, 2023.
 - [Vilkårlig politiovervåkning undergraver befolkningens tillit](https://www.digi.no/artikler/debatt-vilkarlig-politiovervakning-undergraver-befolkningens-tillit/516205), digi.no, January 4, 2022.
 - [Improved privacy in the Norwegian contact tracing app](https://ecmiindmath.org/2021/01/28/improved-privacy-in-the-norwegian-contact-tracing-app), ECMI, January 28, 2021.
@@ -77,7 +77,7 @@ permalink: /media/
 - [Smittestopp-kritiker: - Versjon 2 blir trygg å bruke](https://www.kode24.no/kodenytt/smittestopp-kritiker---versjon-2-blir-trygg-a-bruke/73072522), Kode24, November 17, 2020.
 - [Møter framtida med teknologi og programmering](https://www.hvl.no/aktuelt/moter-framtida-med-teknologi-og-programmering), HVL, March 30, 2017.
 - [- Lær kidsa koding](https://www.adressa.no/nyheter/i/EwrWBK/laer-kidsa-koding), Adresseavisen, November 11, 2015.
-- [Her lærer barna det «hemmelige» kodespråket](https://www.online.no/trender/kidsakoder.jsp), Online.no, June 29, 2015.
+- Her lærer barna det «hemmelige» kodespråket, Online.no, June 29, 2015.
 - [22 «realfagshelter» skal løfte elevenes mattekunnskaper](https://www.tu.no/artikler/22-realfagshelter-skal-lofte-elevenes-mattekunnskaper/231597), Teknisk Ukeblad, April 7, 2014.
 - [Ungdom lærte seg kodespråk](https://www.h-avis.no/etne/nyheter/siste-nytt/ungdom-larte-seg-kodesprak/s/2-2.921-1.8506076), Haugesunds Avis, July 10, 2014.
 - [Der kidsa får kode](https://www.adressa.no/debatt/i/m1l14v/der-kidsa-far-kode), Adresseavisen, March 24, 2014.

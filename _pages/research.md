@@ -59,7 +59,7 @@ I led the seed project of "[Cryptology and Social Life](https://www.ntnu.edu/iik
 
 ## Theses, Reports, and Software
 
-- **[Privacy-Preserving Cryptography from Zero-Knowledge Proofs](https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/3012606)**  
+- **[Privacy-Preserving Cryptography from Zero-Knowledge Proofs](https://hdl.handle.net/11250/3012606)**  
   PhD thesis, 2022.
 - **[Anonymous Tokens](https://github.com/HenrikWM/anonymous-tokens)**  
   Open-source library, 2020. Winner of the [Privacy by Design Award](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2021/pris-for-innebygd-personvern-til-anonyme-tokens) from the Norwegian Data Protection Authority. Joint work with Henrik Walker Moe and Martin Strand ([docs](https://github.com/HenrikWM/anonymous-tokens/wiki), [slides](/files/Anonym-Smittesporing.pdf)).

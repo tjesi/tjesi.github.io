@@ -42,7 +42,7 @@ The table below gives a rough and admittedly biased history of the foundations o
 | 1982 | Lattice basis reduction (LLL), the starting point of lattice cryptanalysis | Lenstra, Lenstra, and Lovász: [Factoring Polynomials with Rational Coefficients](https://doi.org/10.1007/BF01457454) |
 | 1996 | Worst-case to average-case hardness for lattice problems (SIS) | Ajtai: [Generating Hard Instances of Lattice Problems](https://eccc.weizmann.ac.il/report/1996/007/) |
 | 1998 | NTRU, one of the first practical lattice-based cryptosystems | Hoffstein, Pipher, and Silverman: [NTRU: A Ring-Based Public Key Cryptosystem](https://doi.org/10.1007/BFb0054868) |
-| 2005 | Learning with Errors and Regev encryption | Regev: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography](https://cims.nyu.edu/~regev/papers/qcrypto.pdf) |
+| 2005 | Learning with Errors and Regev encryption | Regev: [On Lattices, Learning with Errors, Random Linear Codes, and Cryptography](https://courant.nyu.edu/~regev/papers/qcrypto.pdf) |
 | 2008 | Lattice trapdoors and hash-and-sign signatures | Gentry, Peikert, and Vaikuntanathan: [Trapdoors for Hard Lattices and New Cryptographic Constructions](https://eprint.iacr.org/2007/432) |
 | 2009 | The first fully homomorphic encryption scheme | Gentry: [Fully Homomorphic Encryption Using Ideal Lattices](https://doi.org/10.1145/1536414.1536440) |
 | 2009 | Fiat–Shamir with aborts, the technique behind efficient lattice signatures without trapdoors | Lyubashevsky: [Fiat-Shamir with Aborts: Applications to Lattice and Factoring-Based Signatures](https://www.iacr.org/archive/asiacrypt2009/59120596/59120596.pdf) |
@@ -67,7 +67,7 @@ The table below gives a rough and admittedly biased history of the foundations o
 
 If you want to understand how ML-KEM and ML-DSA work, start with Vadim Lyubashevsky's [Basic Lattice Cryptography: The concepts behind Kyber (ML-KEM) and Dilithium (ML-DSA)](https://eprint.iacr.org/2024/1287). It is a self-contained tutorial by one of the designers of both schemes, explaining the underlying mathematical concepts and design decisions, as well as the main ideas behind other lattice-based KEMs such as Frodo and NTRU.
 
-For a broader and more theoretical view, Chris Peikert's survey [A Decade of Lattice Cryptography](https://eprint.iacr.org/2015/939) covers the foundations of SIS and LWE, worst-case hardness, ring-based variants, trapdoors, and advanced constructions such as fully homomorphic encryption. Oded Regev's short survey [The Learning with Errors Problem](https://cims.nyu.edu/~regev/papers/lwesurvey.pdf) is a good companion for understanding LWE itself.
+For a broader and more theoretical view, Chris Peikert's survey [A Decade of Lattice Cryptography](https://eprint.iacr.org/2015/939) covers the foundations of SIS and LWE, worst-case hardness, ring-based variants, trapdoors, and advanced constructions such as fully homomorphic encryption. Oded Regev's short survey [The Learning with Errors Problem](https://courant.nyu.edu/~regev/papers/lwesurvey.pdf) is a good companion for understanding LWE itself.
 
 ## Courses and lecture notes
 

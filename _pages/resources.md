@@ -93,7 +93,7 @@ A collection of cryptography resources I have found useful. See also Ran Cohen's
 
 - BIU: [Winter School on Cryptography](https://www.youtube.com/@thebiuresearchcenteronappl8783/playlists)
 - Boneh: [Stanford’s online cryptography course](https://www.coursera.org/learn/crypto)
-- Boneh et al.: [Zero Knowledge Proofs MOOC](https://zk-learning.org)
+- Boneh et al.: [Zero Knowledge Proofs MOOC](https://rdi.berkeley.edu/zk-learning)
 - Chiesa: [Probabilistically Checkable and Interactive Proof Systems](https://youtube.com/playlist?list=PLkFD6_40KJIyWWtxCPBHwGsrutjvwM5_U)
 - Katz: [Cryptography](https://www.coursera.org/learn/cryptography)
 - Stanford: [CS 355 Topics in Cryptography](https://cs355.stanford.edu)

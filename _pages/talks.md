@@ -21,13 +21,13 @@ No upcoming talks.
 
 - "[Quantum-Safe Electronic Voting: Status and Challenges](/files/PQ-Voting.pdf)" – [Trustworthy Evidence-Based Elections](https://www.dagstuhl.de/en/seminars/seminar-calendar/seminar-details/25411), October 2025
 - "[Cryptographic Side-Channels on Embedded Devices](/files/TechTown.pdf)" – [NDC TechTown](https://ndctechtown.com), September 2025
-- "[Zero-Knowledge Proofs: Simultaneously ensuring integrity and privacy](/files/Sikkerhetsfestivalen-ZKP.pdf)" – [Sikkerhetsfestivalen](https://www.sikkerhetsfestivalen.no/program), August 2025
+- "[Zero-Knowledge Proofs: Simultaneously ensuring integrity and privacy](/files/Sikkerhetsfestivalen-ZKP.pdf)" – Sikkerhetsfestivalen, August 2025
 - "[Privacy-Enhancing Cryptography from Lattices](/files/PrivCrypt.pdf)" – Invited Keynote at [PrivCrypt@ACNS](https://privcryptworkshop.github.io), June 2025
-- "[Quantum Computers and Digital Security](/files/KiNS-Tjerand-Silde.pdf)" – [KiNS Webinar: Kvantemigrasjon: Derfor må du handle nå!](https://www.kins.no/arrangementer/fagwebinar-kvantemigrasjon), June 2025
-- "[Olingo: Threshold Lattice Signatures with DKG and Identifiable Abort](/files/Olingo.pdf)" – [Universidad Carlos III de Madrid](https://sites.google.com/view/cryptclub/seminarios), May 2025
-- "[Teaching Cryptography at NTNU](/files/teaching-crypto-NTNU.pdf)" – [Universidad Carlos III de Madrid](https://sites.google.com/view/cryptclub/seminarios), May 2025
+- "[Quantum Computers and Digital Security](/files/KiNS-Tjerand-Silde.pdf)" – KiNS Webinar: Kvantemigrasjon: Derfor må du handle nå!, June 2025
+- "[Olingo: Threshold Lattice Signatures with DKG and Identifiable Abort](/files/Olingo.pdf)" – Universidad Carlos III de Madrid, May 2025
+- "[Teaching Cryptography at NTNU](/files/teaching-crypto-NTNU.pdf)" – Universidad Carlos III de Madrid, May 2025
 - "[Quantum-Safe Threshold Signatures](/files/Threshold-Signatures.pdf)" – [University of Southern Denmark](https://algorithms.sdu.dk/talks.php), Odense, February 2025
-- "[Challenges and Opportunities from Quantum-Safe Cryptography](https://www.youtube.com/watch?v=Ph8yoeN6ZwE)" ([PDF](/files/PQC.pdf)) – [NDC Security](https://ndc-security.com/speakers/tjerand-silde), Oslo, January 2025
+- "[Challenges and Opportunities from Quantum-Safe Cryptography](https://www.youtube.com/watch?v=Ph8yoeN6ZwE)" ([PDF](/files/PQC.pdf)) – [NDC Security](https://ndcsecurity.com/speakers/tjerand-silde), Oslo, January 2025
 
 ### 2024
 
@@ -49,7 +49,7 @@ No upcoming talks.
 - "[Er cyberangrep nesten ustoppelig? Passordknekking på 1-2-3](/files/CtrlAlt-Tjerand.pdf)" – Ctrl/Alt-konferansen, September 2022
 - "[Privacy-Preserving Cryptography from Zero-Knowledge Proofs](/files/Defence.pdf)" – PhD defence, August 2022
 - "[MEGA: Malleable Encryption Goes Awry](/files/Trial.pdf)" – Trial lecture, PhD defence, August 2022
-- Panel: "Passord er farlig og utdatert. Hva nå?" – [Arendalsuka](https://program.arendalsuka.no/event/user-view/18770), August 2022
+- Panel: "Passord er farlig og utdatert. Hva nå?" – Arendalsuka, August 2022
 - "[Achieving Security from Cryptography AND Biometrics](/files/biometrics.pdf)" – [Norwegian Biometric Forum 2022](https://eab.org/events/program/285), May 2022
 - "[Verifiable Decryption for BGV](/files/voting.pdf)" – VOTING 2022 @ Financial Cryptography, April 2022
 - Panel: "Covid Vaccination Credentials" – Brown University, February 2022
@@ -57,7 +57,7 @@ No upcoming talks.
 ### 2021
 
 - "[Lattice-Based Proof of Shuffle and Applications to Electronic Voting](/files/UMD_talk.pdf)" – UMD Crypto Reading Group, October 2021
-- "[Private Contact Tracing and Anonymous Tickets](/files/Contact-Tracing-and-Tickets.pdf)" – [Anonymous Credentials Meeting](https://claucece.github.io/Anonymous-Credentials-Meeting), Online, July 2021
+- "[Private Contact Tracing and Anonymous Tickets](/files/Contact-Tracing-and-Tickets.pdf)" – [Anonymous Credentials Meeting](https://sofiaceli.com/Anonymous-Credentials-Meeting/), Online, July 2021
 - "[Anonymous Tokens for more Private Contact Tracing](/files/Anonymous-Tokens-for-more-Private-Contact-Tracing.pdf)" – [OWASP Norway](https://owasp.org/www-chapter-norway), Online, June 2021
 - "[Lattice-Based Proof of Shuffle and Applications to Electronic Voting](/files/CRYP_T10A.pdf)" – [Cryptographers' Track at the RSA Conference 2021](https://sites.google.com/site/ctrsa2021/conference-program?authuser=0), Online, May 2021
 - "[Anonyme attester i Smittestopp](/files/Innebygget-Personvern.pdf)" – [The Norwegian Data Protection Authority](https://www.datatilsynet.no/en), Online, March 2021
@@ -68,7 +68,7 @@ No upcoming talks.
 - "[Lattice-Based Verifiable Shuffle and Decryption](/files/Mix-Net2.pdf)" – [NTNU Applied Cryptology Lab](https://www.ntnu.edu/iik/nacl-lab), Online, December 2020
 - "[Verifiable Random Secrets and Subliminal-Free Signatures](/files/Master_Presentation.pdf)" – Master's thesis presentation, Trondheim, August 2020
 - "[Challenges in End-to-End Encrypted Group Messaging](/files/GroupMessagingPresentation.pdf)" – [Cryptographic Protocols and Their Applications](https://www.ntnu.edu/studies/courses/TM8107), Trondheim, June 2020
-- "[Intro til Kryptografi](/files/Abelforedrag.pdf)" – [The Norwegian Mathematical Olympiad Preparation Camp](https://abelkonkurransen.no/en), Trondheim, January 2020
+- "[Intro til Kryptografi](/files/Abelforedrag.pdf)" – [The Norwegian Mathematical Olympiad Preparation Camp](https://www.matematikksenteret.no/konkurranser/abelkonkurransen), Trondheim, January 2020
 
 ### 2019
 
@@ -86,9 +86,9 @@ No upcoming talks.
 
 - "[Scientific Dissemination and Public Outreach](/files/outreach.pdf)" – Seminar at the Department of Physics, NTNU, September 2022
 - "[Experiences and Challenges of Being a PhD Candidate](/files/PhD-Intro.pdf)" – Introductory seminar for new PhD students at the IE Faculty, NTNU, April 2022
-- "[Programmering og algoritmisk tenking](/files/Programmering_og_algoritmisk_tenking.pdf)" – [Mathematical Modelling and ICT in the Teaching of Mathematics](https://www.ntnu.edu/studies/courses/SKOLE6232), March 2021
+- "[Programmering og algoritmisk tenking](/files/Programmering_og_algoritmisk_tenking.pdf)" – [Mathematical Modelling and ICT in the Teaching of Mathematics](https://www.ntnu.edu/studies/courses/SKOLE6232/2020), March 2021
 - "[Koderessurser og erfaringer](/files/LKK20.pdf)" – [Applied Programming for Teachers](https://www.ntnu.edu/studies/courses/IT6204), Trondheim, March 2020
 - "[Pedagogikk-kurs for Vektorassistenter](/files/Pedagogikk_kurs_for_vektorprogrammet_FEB20.pdf)" – [Vektorprogrammet](https://vektorprogrammet.no), Trondheim, February 2020
-- "[Algoritmisk tenkning](/files/Algoritmisktankegang.pdf)" – [Mathematical Modelling and ICT in the Teaching of Mathematics](https://www.ntnu.edu/studies/courses/SKOLE6232), Trondheim, January 2020
+- "[Algoritmisk tenkning](/files/Algoritmisktankegang.pdf)" – [Mathematical Modelling and ICT in the Teaching of Mathematics](https://www.ntnu.edu/studies/courses/SKOLE6232/2019), Trondheim, January 2020
 - "[Pedagogikk-kurs for Vektorassistenter](/files/Pedagogikk_kurs_for_vektorprogrammet.pdf)" – [Vektorprogrammet](https://vektorprogrammet.no), Trondheim, August 2019
 - "[Du lærer ikke å forske i forelesning](/files/StudForsk.pdf)" – [StudForsk](https://wiki.math.ntnu.no/studforsk/start), Trondheim, October 2018
