@@ -5,6 +5,7 @@ permalink: /media/
 
 ## Interviews
 
+- [KI-selskaper har funnet svakheter i internetts sikkerhetsløsninger](https://www.aftenposten.no/verden/i/3B9e4X/ki-selskaper-har-funnet-svakheter-i-internetts-sikkerhetsloesninger), Aftenposten, December 7, 2026.
 - [Kryptokalypsen er avlyst, inntil videre](https://www.morgenbladet.no/samfunn/kryptokalypsen-er-avlyst-inntil-videre/10663517), Morgenbladet, December 6, 2026.
 - [Fekk tilgang til nesten 500 Telenor-kontoar ved ein feil](https://www.nrk.no/trondelag/mann-fekk-tilgang-til-nesten-500-telenor-kontoar-ved-ein-feil_-domt-til-fengsel-i-trondelag-tingrett-1.18091262), NRK, December 3, 2026.
 - [Hemmelig AI-funn: – Dette er ikke lenger en øvelse](https://www.finansavisen.no/teknologi/2026/12/03/8400635/slar-alarm-etter-hemmelige-ai-funn-det-har-ingenting-a-si-hvor-sikker-din-egen-mobil-er-sier-ntnu-forsker), Finansavisen, December 3, 2026.
