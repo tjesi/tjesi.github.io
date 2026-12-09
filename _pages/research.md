@@ -6,7 +6,7 @@ permalink: /research/
 ## Publications
 
 - **[Implementing Threshold Signatures for FIDO Authentication](/files/NISK-Threshold.pdf)**  
-  NISK 2026. Joint work with Javier Garcia.
+  NIKT Journal, Volume 38, Issue 3 (NISK 2026) ([DOI](https://doi.org/10.5324/hw521516)). Joint work with Javier García Martínez.
 - **[Distributed Key Generation for NTRU](https://eprint.iacr.org/2026/1854)**  
   CANS 2026 ([DOI](https://doi.org/10.1007/978-981-92-7776-6_2)). Joint work with Patrick Hough, Jérôme Nguyen, and Caroline Sandsbråten.
 - **[Olingo: Threshold Lattice Signatures with DKG and Identifiable Abort](https://eprint.iacr.org/2025/1789)**  
@@ -16,11 +16,11 @@ permalink: /research/
 - **[More Efficient Lattice-Based Verifiable Decryption from LWR](https://dl.acm.org/doi/10.1145/3733811.3767315)**  
   WAHC @ ACM CCS 2025 ([DOI](https://doi.org/10.1145/3733811.3767315)). Joint work with Thomas Haines, Emil August Hovd Olaisen, and Peter Rønne.
 - **[More Efficient Lattice-Based Electronic Voting from NTRU](https://eprint.iacr.org/2023/933)**  
-  IACR Communications in Cryptology, Volume 1, 2024 ([DOI](https://doi.org/10.62056/a69qudhdj)). Joint work with Patrick Hough and Caroline Sandsbråten.
+  IACR Communications in Cryptology, Volume 1, Issue 4, 2025 ([DOI](https://doi.org/10.62056/a69qudhdj)). Joint work with Patrick Hough and Caroline Sandsbråten.
 - **[Two-Round Threshold Lattice-Based Signatures from Threshold Homomorphic Encryption](https://eprint.iacr.org/2023/1318)**  
   PQCrypto 2024 ([DOI](https://doi.org/10.1007/978-3-031-62746-0_12)). Joint work with Kamil Doruk Gur and Jonathan Katz.
 - **[BRAKE: Biometric Resilient Authenticated Key Exchange](https://eprint.iacr.org/2022/1408)**  
-  IEEE Access, Volume 12, 2024 ([DOI](https://doi.org/10.1109/ACCESS.2024.3380915)). Joint work with Pia Bauspieß, Matej Poljuha, Alexandre Tullot, and Anamaria Costache.
+  IEEE Access, Volume 12, 2024 ([DOI](https://doi.org/10.1109/ACCESS.2024.3380915)). Joint work with Pia Bauspieß, Matej Poljuha, Alexandre Tullot, Anamaria Costache, Christian Rathgeb, Jascha Kolberg, and Christoph Busch.
 - **[Verifiable Mix-Nets and Distributed Decryption for Voting from Lattice-Based Assumptions](https://eprint.iacr.org/2022/422)**  
   ACM CCS 2023 ([DOI](https://doi.org/10.1145/3576915.3616683)). Joint work with Diego F. Aranha, Carsten Baum, and Kristian Gjøsteen.
 - **[Verifiable Decryption in the Head](https://eprint.iacr.org/2021/558)**  
@@ -34,7 +34,7 @@ permalink: /research/
 - **[Lattice-Based Proof of Shuffle and Applications to Electronic Voting](https://eprint.iacr.org/2021/338)**  
   CT-RSA 2021 ([DOI](https://doi.org/10.1007/978-3-030-75539-3_10)). Joint work with Diego F. Aranha, Carsten Baum, Kristian Gjøsteen, and Thor Tunge.
 - **[Short paper: Where is the Web Still Insecure? Regional Scans for HTTPS Certificates](/files/Where_is_the_web_still_insecure__Regional_scans_for_HTTPS_certificates.pdf)**  
-  NISK 2018. Joint work with Anushua Hossain and Kristina Nelson.
+  NISK 2018. Joint work with Anushah Hossain and Kristina Nelson.
 {: .pubs}
 
 ## Manuscripts
@@ -49,13 +49,13 @@ permalink: /research/
 
 My research is part of NTNU's [Center for Cyber and Information Security](https://www.ntnu.edu/ccis/center-for-cyber-and-information-security) (CCIS), a national center for research, education, testing, training, and competence development in cyber and information security, with more than 100 partners from industry, government, and academia.
 
-I am Co-Principal Investigator of the project "[OffPAD – Optimizing balance between high security and usability](https://prosjektbanken.forskningsradet.no/en/project/FORISS/321619)" funded with NOK 16 million by the Research Council of Norway, for research on lightweight and post-quantum secure cryptography. This is a joint project with [Danilo Gligoroski](https://www.ntnu.edu/employees/danilo.gligoroski) at NTNU and the cybersecurity company [Pone Biometrics](https://ponebiometrics.com).
+I am Co-Principal Investigator of the project "[OffPAD – Optimizing balance between high security and usability](https://prosjektbanken.forskningsradet.no/en/project/FORISS/321619)" funded with NOK 15.8 million by the Research Council of Norway, for research on lightweight and post-quantum secure cryptography. This is a joint project with [Danilo Gligoroski](https://www.ntnu.edu/employees/danilo.gligoroski) at NTNU and the cybersecurity company [Pone Biometrics](https://ponebiometrics.com).
 
 I received NOK 765,000 from the scientific equipment fund of the [IE Faculty](https://www.ntnu.edu/ie/research) to build a cryptology lab for theoretical and practical cryptographic research and education. The [CRYPTO-LAB](/cryptolab/) is located at [Electro A175](https://link.mazemap.com/B0eIPDBB).
 
 I lead [ToppForsk@IE: Cryptography](https://www.ntnu.edu/web/iik/toppforsk-ie-cryptography), focusing on quantum-safe and privacy-enhancing cryptography, funded with NOK 200,000 by the [NTNU IE Faculty](https://www.ntnu.edu/ie). This is a collaboration with [Kristian Gjøsteen](https://www.ntnu.edu/employees/kristian.gjosteen) and [Jeongeun Park](https://www.ntnu.edu/employees/jeongeun.park).
 
-I led the seed project of "[Cryptology and Social Life](https://www.ntnu.edu/iik/cryptology-and-social-life)" in 2024–2025, and I now lead the technical work package of the project and supervise PhD candidates in it. The project is led by Kristian Gjøsteen and is a collaboration with [Katrien De Moor](https://www.ntnu.edu/employees/katrien.demoor), [Emil André Røyrvik](https://www.ntnu.edu/employees/emil.royrvik), [Petter Grytten Almklov](https://www.ntnu.edu/employees/petter.almklov), [Kristian Gjøsteen](https://www.ntnu.edu/employees/kristian.gjosteen) and [Eric Monteiro](https://www.ntnu.edu/employees/eric.monteiro). In September 2026, we were awarded four four-year PhD positions (about NOK 15 million, 2027–2031) through NTNU's internal call "A more resilient society", to develop secure, privacy-preserving, and democratically aligned digital identity wallets for Norway, with one PhD position in each of the four participating departments.
+I led the seed project of "[Cryptology and Social Life](https://www.ntnu.edu/iik/cryptology-and-social-life)" in 2025, and in the new project starting in 2027, I coordinate the activities, lead the technical work package, and supervise PhD candidates. Kristian Gjøsteen led the application for the new project. The project is a collaboration with [Katrien De Moor](https://www.ntnu.edu/employees/katrien.demoor), [Emil André Røyrvik](https://www.ntnu.edu/employees/emil.royrvik), [Petter Grytten Almklov](https://www.ntnu.edu/employees/petter.almklov), [Kristian Gjøsteen](https://www.ntnu.edu/employees/kristian.gjosteen), and [Eric Monteiro](https://www.ntnu.edu/employees/eric.monteiro). In September 2026, we were awarded four four-year PhD positions (about NOK 15 million, 2027–2031) through NTNU's internal call "A more resilient society", to develop secure, privacy-enhancing, and democratically aligned digital identity wallets for Norway, with one PhD position in each of the four participating departments.
 
 ## Theses, Reports, and Software
 

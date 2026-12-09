@@ -26,7 +26,7 @@ Conferences, workshops, and seminars I have attended or will attend.
 
 - **[CSLW 2025](https://www.ntnu.edu/iik/cryptology-and-social-life/workshop)**: Cryptology and Social Life Workshop 2025. December 11–12, 2025 – Trondheim, Norway.
 - **[Attack25](https://attack-konferansen.no/attack-2025)**: The Attack Conference 2025. November 27, 2025 – Oslo, Norway.
-- **[NKS 2025](https://wiki.math.ntnu.no/nks/nks25)**: Norsk Kryptoseminar. October 31, 2025 – Oslo, Norway.
+- **[NKS 2025](https://wiki.math.ntnu.no/nks/nks25)**: Norsk Kryptoseminar. October 31, 2025 – Fornebu, Norway.
 - **[Trustworthy Elections](https://www.dagstuhl.de/seminars/seminar-calendar/seminar-details/25411)**: Dagstuhl Seminar on Trustworthy Evidence-Based Elections. October 5–10, 2025 – Dagstuhl, Germany.
 - **[NDC Tech](https://ndctechtown.com)**: Norwegian Developer Conference Tech Town. September 22–25, 2025 – Kongsberg, Norway.
 - **[Sikkerhetsfestivalen 2025](https://sikkerhetsfestivalen.no)**: August 25–27, 2025 – Lillehammer, Norway.
@@ -48,7 +48,7 @@ Conferences, workshops, and seminars I have attended or will attend.
 ## 2023
 
 - **[CCS 2023](https://www.sigsac.org/ccs/CCS2023)**: The ACM Conference on Computer and Communications Security. November 26–30, 2023 – Copenhagen, Denmark.
-- **[NKS 2023](https://wiki.math.ntnu.no/nks)**: Norsk Kryptoseminar. October 27, 2023 – Oslo, Norway.
+- **[NKS 2023](https://www.mn.uio.no/ifi/english/research/groups/sec/events/nks2023)**: Norsk Kryptoseminar. October 27, 2023 – Oslo, Norway.
 - **[Sikkerhetsfestivalen 2023](https://sikkerhetsfestivalen.no)**: August 28–30, 2023 – Lillehammer, Norway.
 - **[TPMPC 2023](https://www.multipartycomputation.com/tpmpc-2023)**: Theory and Practice of Multi-Party Computation Workshop. June 8–9, 2023 – Aarhus, Denmark.
 - **[Lattices Meet Hashes](https://lattices-meet-hashes23.epfl.ch/index.html)**: Recent Advances in Post-Quantum Zero-Knowledge Proofs. May 1–3, 2023 – Lausanne, Switzerland.

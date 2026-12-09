@@ -102,9 +102,9 @@ Scientists and researchers from around the world have published a series of join
 | May 2024 | [Joint statement of scientists and researchers on EU's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/May2024) | 312 from 35 countries | Signatory |
 | October 2024 | [Joint statement of scientists and researchers on the Proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Oct2024) | 379 from 36 countries | Signatory and press contact for Norway |
 | September 2025 | [Joint statement of scientists and researchers on the EU Presidency's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Sep2025) | 807 from 37 countries | Co-author and press contact for Norway |
-| November 2025 | [Comments on the EU Presidency's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Nov2025) | 17 senior researchers from 14 countries | Co-author |
+| November 2025 | [Comments on the EU Presidency's new proposal for the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Nov2025) | 18 senior researchers from 15 countries | Co-author |
 | March 2026 | [Joint Statement of Security and Privacy Scientists and Researchers on Age Assurance](https://csa-scientist-open-letter.org/ageverif-Feb2026) | 438 from 32 countries | Co-author and press contact for Norway |
-| December 2026 | [Concerns Regarding the Proposed Detection Obligations under the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Dec2026) | 473 from 34 countries | Signatory and press contact for Norway |
+| December 2026 | [Concerns of Scientists and Researchers Regarding the Proposed Detection Measures under the Child Sexual Abuse Regulation](https://csa-scientist-open-letter.org/Dec2026) | 696 from 35 countries | Signatory and press contact for Norway |
 
 ## Official assessments
 

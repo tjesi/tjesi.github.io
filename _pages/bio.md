@@ -13,7 +13,7 @@ Tjerand Silde is an Associate Professor in Cryptology at the Norwegian Universit
 
 Tjerand Silde is an Associate Professor in Cryptology at the Department of Information Security and Communication Technology at the Norwegian University of Science and Technology (NTNU) in Trondheim, where he has led the NTNU Applied Cryptology Lab since 2023. He also works as a Security and Cryptography Expert at Pone Biometrics.
 
-His research focuses on lattice-based cryptography as a foundation for advanced digital signatures and zero-knowledge protocols, with applications to post-quantum security, privacy-preserving authentication, and electronic voting. He received his PhD in Mathematical Sciences from NTNU in 2022. His work on anonymous tokens for the Norwegian contact tracing app received the Norwegian Data Protection Authority's Privacy by Design Award in 2021.
+His research focuses on lattice-based cryptography as a foundation for advanced digital signatures and zero-knowledge protocols, with applications to post-quantum security, privacy-enhancing authentication, and electronic voting. He received his PhD in Mathematical Sciences from NTNU in 2022. His work on anonymous tokens for the Norwegian contact tracing app received the Norwegian Data Protection Authority's Privacy by Design Award in 2021.
 
 Before his PhD, he was project manager for the coding initiative Lær Kidsa Koding at IKT-Norge (2014–2017), and he taught programming and mathematics in teacher education at Western Norway University of Applied Sciences (2017–2020). During his PhD, he was a visiting researcher at Aarhus University (2020) and the University of Maryland (2021–2022).
 

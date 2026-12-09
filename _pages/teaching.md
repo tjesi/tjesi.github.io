@@ -5,7 +5,7 @@ permalink: /teaching/
 
 ## Teaching Projects
 
-I was awarded NOK 58,000 for the [Excited](https://www.ntnu.edu/excited) mini-project "[Cracking the Code: The Key to Quality Cryptography Education](https://www.ntnu.edu/excited/insights-from-mini-projects)".
+I was awarded NOK 58,000 for an [Excited](https://www.ntnu.edu/excited) mini-project on [hands-on cryptography training](https://www.ntnu.edu/excited/excited-miniprojects), described in [Cracking the Code](https://www.ntnu.edu/excited/insights-from-mini-projects).
 
 The material for my courses is publicly available on the course websites for [TTM4135 Applied Cryptography and Network Security](https://ttm4135.iik.ntnu.no) and [TTM4205 Secure Cryptographic Implementations](http://ttm4205.iik.ntnu.no).
 
