@@ -6,7 +6,7 @@ description: "An unofficial page for the NTNU Applied Cryptology Lab (NaCl), lis
 
 Welcome to the unofficial page of the NTNU Applied Cryptology Lab (NaCl), a cryptography group at NTNU with members at the [Department of Information Security and Communication Technology](https://www.ntnu.edu/iik) and the [Department of Mathematical Sciences](https://www.ntnu.edu/imf), in Trondheim and Gjøvik. The [official group page](https://www.ntnu.edu/iik/nacl-lab) only lists current members, so this page aims to list everyone who is or has been part of the group. If you find an omission or a mistake, please [send me an email](mailto:tjerand.silde@ntnu.no).
 
-*Last updated: November 2026.*
+*Last updated: December 2026.*
 
 <figure class="photo-main">
   <img src="/images/nacl-2026.jpg" alt="The NTNU Applied Cryptology Lab in 2026">
@@ -186,6 +186,9 @@ Research projects in cryptography at NTNU with group members as project leaders 
 
 | Years | Project | Leader / participant | Funding |
 | --- | --- | --- | --- |
+| 2026–2027 | The Emergence of Information Security in Norway | Tjerand Silde | NTNU Community seed funding |
+| 2027–2032 | [Cryptagile: Agile Post-Quantum Cryptography for Resilient Digital Ecosystems](https://www.forskningsradet.no/nyheter/2026/200-millioner-kroner-forskning-mer-digital-motstandskraft/) | Tjerand Silde<br>Kristian Gjøsteen | RCN |
+| 2027–2032 | [Priennor: Privacy-Enhancing Technologies for Secure and Resilient Digital Ecosystems](https://www.forskningsradet.no/nyheter/2026/200-millioner-kroner-forskning-mer-digital-motstandskraft/) | Tjerand Silde<br>Jeongeun Park | RCN |
 | 2026–2028 | [QARC: Quantum-Resistant Cryptography in Practice](https://cordis.europa.eu/project/id/101225691) | Kristian Gjøsteen | Horizon Europe |
 | 2025–2031 | [Cryptology and Social Life: Digital Identity Wallets](https://www.ntnu.edu/iik/cryptology-and-social-life) | Tjerand Silde<br>Kristian Gjøsteen | NTNU: "A more resilient society" |
 | 2025–2028 | [ToppForsk@IE: Cryptography](https://www.ntnu.edu/web/iik/toppforsk-ie-cryptography) | Tjerand Silde<br>Kristian Gjøsteen<br>Jeongeun Park | NTNU IE Faculty |
