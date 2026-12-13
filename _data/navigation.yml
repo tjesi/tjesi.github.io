@@ -33,5 +33,8 @@ main:
   - title: "NaCl"
     url: /nacl/
 
+  - title: "CRYPTO-LAB"
+    url: /cryptolab/
+
   - title: "Resources"
     url: /resources/
