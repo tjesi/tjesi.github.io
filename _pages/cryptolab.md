@@ -28,10 +28,25 @@ My master's students use the lab as their office in the spring semester, and for
 - **Dell OptiPlex 7010 Plus Tower:** eight desktop computers with Intel Core i9-13900 processors (24 cores, 32 threads), 64 GB RAM, 1 TB storage, and AMD Radeon RX 6500 graphics ([more info](https://www.delltechnologies.com/asset/en-us/products/desktops-and-all-in-ones/technical-support/optiplex-tower-7010-plus-technical-guidebook.pdf)).
 - **Dell Pro Max with NVIDIA GB10:** a compact AI workstation with the NVIDIA GB10 Grace Blackwell Superchip, 128 GB unified memory, and up to one petaflop of FP4 AI performance, running NVIDIA DGX OS. It will be used for AI-assisted cryptanalysis, benchmarking, and formal verification ([more info](https://www.dell.com/en-us/blog/dell-pro-max-with-gb10-purpose-built-for-ai-developers/)).
 
-![ChipWhisperer-Husky](/images/cwhusky.jpg)
-
-![Dell OptiPlex 7010 Plus Tower](/images/optiplex.jpg){: height="201"} ![Intel Core i9 processor](/images/i9.jpg){: height="201"}  
-*Dell OptiPlex 7010 Plus Tower and Intel Core i9 processor. Images: Dell and Intel.*
-
-![Dell Pro Max with NVIDIA GB10 on a desk](/images/gb10-desk.jpg){: height="201"} ![Exploded view of the Dell Pro Max with NVIDIA GB10](/images/gb10.jpg){: height="201"}  
-*Dell Pro Max with NVIDIA GB10. Images: [Dell](https://www.dell.com/en-us/blog/dell-pro-max-with-gb10-purpose-built-for-ai-developers/).*
+<div class="lab-photos">
+  <figure>
+    <img src="/images/cwhusky.jpg" alt="ChipWhisperer-Husky">
+    <figcaption>ChipWhisperer-Husky</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/optiplex.jpg" alt="Dell OptiPlex 7010 Plus Tower">
+    <figcaption>Dell OptiPlex 7010 Plus Tower (image: Dell)</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/i9.jpg" alt="Intel Core i9 processor">
+    <figcaption>Intel Core i9 (image: Intel)</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/gb10-desk.jpg" alt="Dell Pro Max with NVIDIA GB10 on a desk">
+    <figcaption>Dell Pro Max with NVIDIA GB10 (image: Dell)</figcaption>
+  </figure>
+  <figure>
+    <img src="/images/gb10.jpg" alt="Exploded view of the Dell Pro Max with NVIDIA GB10">
+    <figcaption>Inside the GB10 (image: Dell)</figcaption>
+  </figure>
+</div>
