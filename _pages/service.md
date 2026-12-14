@@ -17,7 +17,7 @@ I organized the workshop [Foundations and Applications of Zero-Knowledge Proofs]
 
 I was on the organizing committee of [IACR Eurocrypt 2022](https://eurocrypt.iacr.org/2022) in Trondheim, with [Colin Boyd](https://scholar.google.com/citations?user=CIfBKmMAAAAJ) as General Chair.
 
-I organized the [Norwegian Crypto Seminar 2020](https://wiki.math.ntnu.no/nks/nks20) with Kristian Gjøsteen and Martin Strand, the [Norwegian Crypto Seminar 2021](https://wiki.math.ntnu.no/nks/nks21) with Lise Millerjord and Martin Strand, and the [Norwegian Crypto Seminar 2024](https://wiki.math.ntnu.no/nks/nks24) with Slobodan Petrovic. NTNU will host the [Norwegian Crypto Seminar 2027](https://wiki.math.ntnu.no/nks/nks27) in Trondheim.
+I organized the [Norwegian Crypto Seminar 2020](https://wiki.math.ntnu.no/nks/nks20) with Kristian Gjøsteen and Martin Strand, the [Norwegian Crypto Seminar 2021](https://wiki.math.ntnu.no/nks/nks21) with Lise Millerjord and Martin Strand, and the [Norwegian Crypto Seminar 2024](https://wiki.math.ntnu.no/nks/nks24) with Slobodan Petrovic. NTNU will host the [Norwegian Crypto Seminar 2027](https://wiki.math.ntnu.no/nks/nks27) in Trondheim in October 2027.
 
 ## University Service
 
