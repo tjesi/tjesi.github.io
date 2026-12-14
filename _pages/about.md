@@ -15,7 +15,7 @@ I lead work packages in the Research Council of Norway projects Cryptagile, on a
 
 I am a Security and Cryptography Expert at the cybersecurity company [Pone Biometrics](https://ponebiometrics.com), and a member of the [International Association for Cryptologic Research](https://iacr.org) (IACR).
 
-A short [biography and press photo](/bio/) are available for talks, events, and press.
+You can read more about the [NTNU Applied Cryptology Lab (NaCl)](/nacl/), our [CRYPTO-LAB](/cryptolab/), my research on [digital identity wallets](/wallets/), and the EU's proposed [Chat Control](/chatcontrol/) regulation. A short [biography and press photo](/bio/) are available for talks, events, and press.
 
 ## News
 

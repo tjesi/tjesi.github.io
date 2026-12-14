@@ -3,6 +3,8 @@ title: "Media"
 permalink: /media/
 ---
 
+See my [Chat Control](/chatcontrol/) page for background on the EU's proposed Child Sexual Abuse Regulation, including the open letters I have co-authored and signed, and a timeline.
+
 ## Interviews
 
 - [Må ta det på alvor](https://www.dagbladet.no/nyheter/ma-ta-det-pa-alvor/85515385), Dagbladet, December 9, 2026.

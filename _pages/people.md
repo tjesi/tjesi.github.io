@@ -3,7 +3,7 @@ title: "People"
 permalink: /people/
 ---
 
-Interested in working with me? See [Working with me](/supervision/) for more information.
+Interested in working with me? See [Working with me](/supervision/) for more information. For everyone who is or has been part of the group, see the [NTNU Applied Cryptology Lab (NaCl)](/nacl/) page, and for the research projects of several of my students, see [digital identity wallets](/wallets/).
 
 ## Postdocs and Researchers
 

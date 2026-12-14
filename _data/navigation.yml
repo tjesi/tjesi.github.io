@@ -24,17 +24,5 @@ main:
   - title: "Lattices"
     url: /lattices/
 
-  - title: "Wallets"
-    url: /wallets/
-
-  - title: "Chat Control"
-    url: /chatcontrol/
-
-  - title: "NaCl"
-    url: /nacl/
-
-  - title: "CRYPTO-LAB"
-    url: /cryptolab/
-
   - title: "Resources"
     url: /resources/
