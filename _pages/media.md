@@ -7,6 +7,7 @@ See my [Chat Control](/chatcontrol/) page for background on the EU's proposed Ch
 
 ## Interviews
 
+- [Regjeringen ber kommunene sikre seg mot dataangrep – KS vil ha penger, ikke råd](https://www.kommunal-rapport.no/nyheter/regjeringen-ber-kommunene-sikre-seg-mot-dataangrep-ks-vil-ha-penger-ikke-rad/887233), Kommunal Rapport, December 15, 2026.
 - [Må ta det på alvor](https://www.dagbladet.no/nyheter/ma-ta-det-pa-alvor/85515385), Dagbladet, December 9, 2026.
 - [Når alle låser åpner seg: Kryptering under angrep fra kunstig intelligens](https://www.demodemo.no/historie/slPBDGoX-af0aCjJI-b665e), Demo, December 9, 2026.
 - [KI-selskaper har funnet svakheter i internetts sikkerhetsløsninger](https://www.aftenposten.no/verden/i/3B9e4X/ki-selskaper-har-funnet-svakheter-i-internetts-sikkerhetsloesninger), Aftenposten, December 7, 2026.
