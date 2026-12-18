@@ -23,14 +23,11 @@ A collection of cryptography resources I have found useful. See also Ran Cohen's
 - Galbraith: [Mathematics of Public Key Cryptography](https://www.math.auckland.ac.nz/~sgal018/crypto-book/crypto-book.html)
 - Gjøsteen: [Cryptography](https://wiki.math.ntnu.no/tma4160/notes)
 - Goldwasser and Bellare: [Lecture Notes on Cryptography](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
-- Katz: [Introduction to Cryptography](http://www.cs.umd.edu/~jkatz/crypto/s18/lectures.html)
 - Lindell: [How To Simulate It – A Tutorial on the Simulation Proof Technique](https://eprint.iacr.org/2016/046)
 - Menezes, van Oorschot and Vanstone: [Handbook of Applied Cryptography](https://cacr.uwaterloo.ca/hac)
-- Ostrovsky: [Foundations of Cryptography](http://web.cs.ucla.edu/~rafail/PUBLIC/OstrovskyDraftLecNotes2010.pdf)
 - Pass and Shelat: [A Course in Cryptography](https://www.cs.cornell.edu/courses/cs4830/2010fa/lecnotes.pdf)
 - Rosulek: [The Joy of Cryptography](https://joyofcryptography.com)
 - Shoup: [A Computational Introduction to Number Theory and Algebra](https://shoup.net/ntb/)
-- Smart: [Cryptography Made Simple](https://link.springer.com/book/10.1007/978-3-319-21936-3)
 - Thaler: [Proofs, Arguments, and Zero-Knowledge](https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf)
 
 ## Cryptography in Norway

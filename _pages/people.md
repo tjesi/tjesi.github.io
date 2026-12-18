@@ -5,18 +5,18 @@ permalink: /people/
 
 Interested in working with me? See [Working with me](/supervision/) for more information. For everyone who is or has been part of the group, see the [NTNU Applied Cryptology Lab (NaCl)](/nacl/) page, and for the research projects of several of my students, see [digital identity wallets](/wallets/).
 
-## Postdocs and Researchers
-
-- [Hans Heum](https://www.simula.no/people/hansh) (Postdoc 2023–2026, hosted at the Department of Mathematical Sciences)
-- [Dan Zhang](https://www.ntnu.edu/employees/dan.zhang) (Researcher 2025–2026, jointly hosted with Danilo Gligoroski)
-- [Javier García Martínez](https://es.linkedin.com/in/javier-garc%C3%ADa-mart%C3%ADnez-0a2a69231) (Researcher on a FIDO threshold signature project, fall 2025)
-
 ## PhD Students
 
 - Sunniva Engan (Industrial PhD 2027–, with Norsk Helsenett, main supervisor)
 - [Pedro Cardona](https://www.ntnu.edu/employees/pedro.p.cardona) (PhD 2026–, co-supervisor with Jeongeun Park)
 - [Caroline Sandsbråten](https://www.ntnu.edu/employees/caroline.sandsbraten) (PhD 2022–, main supervisor)
 - [Emil August Hovd Olaisen](https://www.ntnu.edu/employees/emil.august.olaisen) (PhD 2022–, main supervisor)
+
+## Postdocs and Researchers
+
+- [Hans Heum](https://www.simula.no/people/hansh) (Postdoc 2023–2026, hosted at the Department of Mathematical Sciences)
+- [Dan Zhang](https://www.ntnu.edu/employees/dan.zhang) (Researcher 2025–2026, jointly hosted with Danilo Gligoroski)
+- [Javier García Martínez](https://es.linkedin.com/in/javier-garc%C3%ADa-mart%C3%ADnez-0a2a69231) (Researcher on a FIDO threshold signature project, fall 2025)
 
 ## Bachelor's and Master's Students
 

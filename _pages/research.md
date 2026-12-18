@@ -3,7 +3,8 @@ title: "Research"
 permalink: /research/
 ---
 
-I lead the [NTNU Applied Cryptology Lab (NaCl)](/nacl/), and our experimental work takes place in the [CRYPTO-LAB](/cryptolab/). One of my main application areas is [digital identity wallets](/wallets/).
+I lead the [NTNU Applied Cryptology Lab (NaCl)](/nacl/), and our experimental work takes place<br>
+in the [CRYPTO-LAB](/cryptolab/). One of my main application areas is [digital identity wallets](/wallets/).
 
 ## Publications
 
