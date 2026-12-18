@@ -19,12 +19,11 @@ You can read more about the [NTNU Applied Cryptology Lab (NaCl)](/nacl/), our [C
 
 ## News
 
-- I signed an [open letter](https://cryptography-letter.ai/) with more than 150 cryptographers, asking Anthropic and OpenAI to give researchers access to state-of-the-art AI models for cryptanalysis.
+- In December 2026, I signed open letters asking Anthropic and OpenAI to give [cryptographers access](https://cryptography-letter.ai/) to state-of-the-art AI models, warning against the latest [Chat Control](https://csa-scientist-open-letter.org/Dec2026) proposal, and urging the EU to remove a [dependency on Apple and Google](https://www.cs.ru.nl/~jhh/publications/open-letter-wallet.pdf) from the EU Digital Identity Wallet.
 - The Research Council of Norway has [awarded NOK 30 million each](https://www.forskningsradet.no/nyheter/2026/200-millioner-kroner-forskning-mer-digital-motstandskraft/) to Cryptagile and Priennor, two projects on post-quantum and privacy-enhancing cryptography where I lead work packages. We will hire for five positions, to be announced at [iacr.org/jobs](https://iacr.org/jobs).
 - In an [interview with Morgenbladet](https://www.morgenbladet.no/samfunn/kryptokalypsen-er-avlyst-inntil-videre/10663517) (in Norwegian), I explain why the recent reports about AI finding weaknesses in today's cryptography are more reassuring than alarming, and why the transition to quantum-safe cryptography should continue at full speed.
 - I rewrote the [Lattices](/lattices/) page with an introduction to lattice-based cryptography, a brief history of the field, and a curated selection of resources, and added new pages about [Chat Control](/chatcontrol/), [digital identity wallets](/wallets/), and the [NTNU Applied Cryptology Lab](/nacl/).
 - The [Cryptology and Social Life](https://www.ntnu.edu/iik/cryptology-and-social-life) project has been awarded four four-year PhD positions through NTNU's internal call "A more resilient society". The new project will develop secure, privacy-enhancing, and democratically aligned digital identity wallets for Norway, with one PhD position in each of the four participating departments from 2027 to 2031.
-- Since September 2025, I have co-authored and signed open letters from hundreds of scientists on the EU's proposed Child Sexual Abuse Regulation ("Chat Control"), most recently in [December 2026](https://csa-scientist-open-letter.org/Dec2026). See my [Chat Control](/chatcontrol/) page for an overview.
 - I joined NTNU as Associate Professor in Cryptology on September 1, 2022.
 
 I support the [Electronic Frontier Foundation](https://supporters.eff.org/donate), the [Tor Project](https://donate.torproject.org), and the [Signal Foundation](https://signal.org/donate).
